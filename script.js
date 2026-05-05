@@ -1,10 +1,4 @@
-// var h1 = document.querySelector(" h1")
-// h1.style.color='red';
-// h1.innerHTML = "Hello bhai";
-// h1.addEventListener("click",function(){
-//     h1.style.color = "blue";
-//     h1.innerHTML = "Hello bhaiya";
-// });
+
 
 var btn =document.querySelector("button")
 var box = document.querySelector(".box")
